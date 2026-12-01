@@ -1,7 +1,25 @@
 # Calculadora estrutural
 
-Calculadora de pórticos e vigas planas (barras, apoios, rótulas, cargas) com perguntas no terminal
-e resultados em uma janela com menu de visões. Usa o motor [anastruct](https://pypi.org/project/anastruct/).
+Calculadora de **pórticos e vigas planas**: você desenha a estrutura na tela (barras, apoios e
+cargas) e ela calcula pelo método dos elementos finitos, com o motor
+[anastruct](https://pypi.org/project/anastruct/), mostrando reações, esforços (momento fletor,
+cortante e normal) e a deformada.
+
+O que ela oferece:
+
+- **Editor gráfico** (modo padrão): ferramentas com ícone para desenhar barras, apoios (articulado,
+  fixo, rolete e mola) e cargas (força, momento e distribuída), com desfazer, zoom e ajuste de tela.
+- **Validação antes do cálculo**: confere geometria, apoios e cargas e destaca em amarelo os nós
+  que ainda precisam de apoio.
+- **Resultados na mesma janela**: estrutura, reações, momento fletor, cortante, normal e
+  deformada, com resumo e verificação de equilíbrio. Os esforços seguem a convenção de sinais da
+  engenharia (veja mais abaixo).
+- **Projetos em arquivo** (.json) para salvar e abrir; **relatório em PDF** e **imagens PNG**
+  das visões, no modo terminal.
+- **Modo terminal** alternativo (`--terminal`), que também permite rótulas, propriedades próprias
+  por barra (EA e EI) e combinação de casos de carga.
+
+Testada com Python 3.12 no Windows. Precisa do Tkinter, que normalmente já vem com o Python.
 
 ## Autores
 
@@ -72,7 +90,7 @@ vigas em balanço, embaixo em colunas.
 Limitações do editor: rótulas, EA/EI próprios das barras e a numeração dos nós não são editados na
 tela; para isso use o modo terminal ou edite o .json.
 
-Para o modo antigo (só perguntas no terminal): `python calculadora.py --terminal`.
+Para o modo alternativo, só com perguntas no terminal: `python calculadora.py --terminal`.
 
 O programa pergunta (modo terminal):
 
