@@ -3,6 +3,12 @@
 Calculadora de pórticos e vigas planas (barras, apoios, rótulas, cargas) com perguntas no terminal
 e resultados em uma janela com menu de visões. Usa o motor [anastruct](https://pypi.org/project/anastruct/).
 
+## Autores
+
+- Bruno José Rosseto
+- Pedro Henrique Pereira Pelaquini dos Santos
+- Victor Garcia Ferreira Orestes
+
 ## Instalação
 
 ```
