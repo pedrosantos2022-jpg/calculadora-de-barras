@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos gerados pelo uso do programa (projetos salvos, relatórios e imagens exportadas)
+projeto.json
+relatorio*.pdf
+visao_*.png
